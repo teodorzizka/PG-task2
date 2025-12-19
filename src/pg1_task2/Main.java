@@ -38,23 +38,17 @@ public class Main {
         JButton b = new JButton(text);
         b.setAlignmentX(Component.LEFT_ALIGNMENT);
         b.setMaximumSize(new Dimension(Integer.MAX_VALUE, 36));
-        b.addActionListener(e -> onClick.run());
+        b.addActionListener(ignored -> onClick.run());
         return b;
     }
     private static JToggleButton toggle(String text, Runnable onClick) {
         JToggleButton b = new JToggleButton(text);
         b.setAlignmentX(Component.LEFT_ALIGNMENT);
         b.setMaximumSize(new Dimension(Integer.MAX_VALUE, 36));
-        b.addActionListener(e -> onClick.run());
+        b.addActionListener(ignored -> onClick.run());
         return b;
     }
 
-    private static JLabel hint(String html) {
-        JLabel l = new JLabel("<html><div style='width:240px;'>" + html + "</div></html>");
-        l.setAlignmentX(Component.LEFT_ALIGNMENT);
-        l.setBorder(BorderFactory.createEmptyBorder(4, 0, 6, 0));
-        return l;
-    }
 
 
 
